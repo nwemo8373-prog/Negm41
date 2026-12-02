@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نجم بيئة معزولة • NEGM — Your Second Android</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <img src="assets/images/negm-logo.jpg" alt="نجم بيئة معزولة" />
+        <div>
+          نجم بيئة معزولة
+          <small>MORPH X • NEGM PLATFORM</small>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="features.html">المميزات</a>
+        <a href="download.html">التنزيل</a>
+        <a href="privacy.html">الخصوصية</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge">Android 7.0+ • No Root Required</span>
+          <h1>بيئتك الثانية المعزولة داخل هاتفك</h1>
+          <p>
+            <strong>نجم بيئة معزولة (NEGM / MORPH X)</strong> يمنحك مساحة عمل مستقلة بهويتها
+            التخزينية، ومدير ملفات SAF الذي ينشئ مجلداً مستقلاً تماماً عن باقي التطبيقات، مع
+            جسر إشعارات مستمر 24/7 وتحديثات تلقائية عبر GitHub Releases.
+          </p>
+          <div class="hero-actions">
+            <a href="download.html" class="btn btn-primary">تحميل التطبيق (APK)</a>
+            <a href="features.html" class="btn btn-outline">استكشاف المعمارية</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/images/negm-hero.jpg" alt="واجهة نجم بيئة معزولة" />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">لماذا نجم بيئة معزولة؟</h2>
+      <p class="section-subtitle">بنية معيارية حقيقية بدون Root وبدون المساس ببياناتك الشخصية</p>
+      <div class="card-grid">
+        <div class="card highlight">
+          <h3>إشعارات متواصلة 24/7</h3>
+          <p>
+            جسر إشعارات فعلي عبر <code>NotificationListenerService</code> وخدمة
+            <code>Foreground (dataSync)</code> لترحيل إشعارات واتساب والتطبيقات إلى نجم على مدار الساعة.
+          </p>
+        </div>
+        <div class="card">
+          <h3>مجلد مستقل عبر SAF</h3>
+          <p>
+            وصول آمن للملفات الداخلية وإنشاء مجلد مستقل تماماً (<code>NEGM_Isolated_*</code>)
+            لحماية ملفاتك دون صلاحيات تخزين شاملة.
+          </p>
+        </div>
+        <div class="card">
+          <h3>تحديث تلقائي من GitHub</h3>
+          <p>
+            يفحص التطبيق إصدارات <strong>GitHub Releases</strong> ويعرض في النسخة القديمة تنبيه
+            <strong>"تحديث الآن"</strong> المرتبط مباشرةً برابط التنزيل.
+          </p>
+        </div>
+        <div class="card">
+          <h3>نسخ احتياطي موثق</h3>
+          <p>
+            أرشفة ZIP كاملة مع التحقق عبر SHA-256 وتوقيع Android Keystore HMAC-SHA256 واستعادة آمنة.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">الشفافية التقنية وتوافق المحرك</h2>
+      <div class="card">
+        <p>
+          يعمل نجم حالياً في <strong>وضع التوافق المعزول (Compatibility Workspace Mode)</strong>:
+          يوفر عزلاً فعلياً للتخزين والنسخ الاحتياطي وملفات الأجهزة الافتراضية وتجربة الإشعارات 24/7
+          دون الحاجة لصلاحيات Root. لا يدعي الموقع تشغيل نظام تشغيل كامل داخل المتصفح، ولا يدعي
+          التطبيق تشغيل نواة أندرويد مستقلة قبل ربط محرك افتراضي أصلي متوافق.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">التثبيت السريع والأسئلة الشائعة</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>هل يؤثر على صوري أو تطبيقاتي الأصلية؟</h3>
+          <p>لا أبداً. جميع ملفات نجم تُحفظ في مساحة معزولة مستقلة وحذف أي بيئة لا يمس ملفات الهاتف.</p>
+        </div>
+        <div class="card">
+          <h3>كيف يعمل بدون إنترنت؟</h3>
+          <p>إدارة البيئات والملفات والنسخ الاحتياطي والتوثيق تعمل 100% أوفلاين؛ الإنترنت مطلوب فقط لفحص تحديثات GitHub وتنزيل الحزم.</p>
+        </div>
+        <div class="card">
+          <h3>التوافق المدعوم</h3>
+          <p>يدعم أجهزة Android 7.0 (API 24) حتى Android 16 (API 36) مع دعم كامل للهواتف والأجهزة اللوحية.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <div>© 2026 نجم بيئة معزولة • NEGM (MORPH X Platform)</div>
+      <div>
+        <a href="privacy.html">سياسة الخصوصية</a> •
+        <a href="download.html">صفحة التنزيل</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

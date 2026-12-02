@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="negm_workspaces" path="negm_workspaces/" />
+    <files-path name="negm_backups" path="negm_backups/" />
+    <cache-path name="apk_downloads" path="apk_downloads/" />
+</paths>

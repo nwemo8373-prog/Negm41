@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تنزيل التطبيق • نجم بيئة معزولة</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <img src="assets/images/negm-logo.jpg" alt="نجم بيئة معزولة" />
+        <div>نجم بيئة معزولة<small>GITHUB RELEASES DOWNLOAD</small></div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="features.html">المميزات</a>
+        <a href="download.html" class="active">التنزيل</a>
+        <a href="privacy.html">الخصوصية</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1 class="section-title">تنزيل نجم بيئة معزولة (Android APK)</h1>
+      <p class="section-subtitle">
+        يتم جلب حالة البناء والإصدار مباشرةً من مستودع GitHub Releases (<code id="repo-slug-label">OWNER/REPOSITORY</code>).
+      </p>
+
+      <div class="card highlight" id="release-status-box">
+        <span id="release-status-pill" class="status-pill status-progress">جاري التحقق من GitHub Releases...</span>
+
+        <table class="meta-table">
+          <tr>
+            <td>أحدث إصدار</td>
+            <td id="release-version">—</td>
+          </tr>
+          <tr>
+            <td>تاريخ النشر</td>
+            <td id="release-date">—</td>
+          </tr>
+          <tr>
+            <td>حجم ملف APK</td>
+            <td id="release-size">—</td>
+          </tr>
+          <tr>
+            <td>التوافق</td>
+            <td>Android 7.0 (API 24) أو أحدث • بدون Root</td>
+          </tr>
+        </table>
+
+        <h3>سجل التغييرات (Changelog)</h3>
+        <div id="release-changelog" class="code-box" style="margin: 10px 0 18px;">جاري القراءة...</div>
+
+        <div class="hero-actions">
+          <a id="direct-apk-download-btn" href="#" class="btn btn-primary" style="display: none;">تنزيل APK المباشر</a>
+          <a id="latest-release-page-link" href="https://github.com/OWNER/REPOSITORY/releases/latest" class="btn btn-outline" target="_blank" rel="noopener">
+            فتح صفحة GitHub Releases
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">تعليمات التثبيت</h2>
+      <div class="card">
+        <p>1. اضغط على زر التنزيل المباشر أعلاه أو افتح <strong>GitHub Releases</strong> لتحميل أحدث ملف <code>.apk</code>.</p>
+        <p>2. افتح الملف المحمّل على هاتفك ووافق على التثبيت من المصدر المختار.</p>
+        <p>3. عند نشر أي إصدار جديد مستقبلاً، سيظهر لك زر <strong>تحديث الآن</strong> تلقائياً داخل النسخة القديمة.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <div>© 2026 نجم بيئة معزولة • NEGM</div>
+      <div><a href="privacy.html">سياسة الخصوصية</a></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

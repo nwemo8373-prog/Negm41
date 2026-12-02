@@ -1,0 +1,6 @@
+{
+  "name": "نجم بيئة معزولة",
+  "description": "NEGM Isolated Android Workspace — Virtual Device Profiles, 24/7 Notification Bridge, SAF Isolated Storage Vault, and GitHub Release Auto-Updater.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

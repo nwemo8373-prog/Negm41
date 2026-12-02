@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">نجم بيئة معزولة</string>
+    <string name="app_tagline">بيئتك الثانية المعزولة داخل هاتفك • YOUR SECOND ANDROID. INSIDE YOUR PHONE.</string>
+    <string name="default_github_owner">OWNER</string>
+    <string name="default_github_repo">REPOSITORY</string>
+    <string name="notif_channel_relay_name">إشعارات البيئة المعزولة (24/7)</string>
+    <string name="notif_channel_relay_desc">إشعارات التطبيقات والرسائل المرحّلة داخل بيئة نجم المعزولة</string>
+    <string name="notif_channel_keepalive_name">حالة تشغيل بيئة نجم</string>
+    <string name="notif_channel_keepalive_desc">إشعار مستمر لضمان عمل الإشعارات والبيئة على مدار 24 ساعة</string>
+    <string name="notif_channel_updates_name">تحديثات GitHub Releases</string>
+    <string name="notif_channel_updates_desc">تنبيهات توفر إصدارات جديدة من التطبيق عبر GitHub</string>
+    <string name="notification_listener_label">جسر إشعارات نجم (24/7)</string>
+</resources>
