@@ -28,17 +28,20 @@ class WebsiteAndWorkflowTest {
 
     @Test
     fun `github workflows exist with required build and pages deploy configuration`() {
-        val androidWorkflow = resolveRepoFile(".github/workflows/android-build.yml").readText()
+        val androidWorkflow = resolveRepoFile(".github/workflows/build-apk.yml").readText()
         val pagesWorkflow = resolveRepoFile(".github/workflows/pages-deploy.yml").readText()
 
-        assertTrue(androidWorkflow.contains("testDebugUnitTest"))
-        assertTrue(androidWorkflow.contains("lintDebug"))
-        assertTrue(androidWorkflow.contains("assembleDebug"))
-        assertTrue(androidWorkflow.contains("upload-artifact"))
-        assertTrue(androidWorkflow.contains("KEYSTORE_BASE64"))
+        assertTrue(androidWorkflow.contains("actions/checkout@v6"))
+        assertTrue(androidWorkflow.contains("actions/setup-java@v5"))
+        assertTrue(androidWorkflow.contains("gradle/actions/setup-gradle@v6"))
+        assertTrue(androidWorkflow.contains("actions/upload-artifact@v7"))
+        assertTrue(androidWorkflow.contains("gradle :app:testDebugUnitTest"))
+        assertTrue(androidWorkflow.contains("gradle :app:lintDebug"))
+        assertTrue(androidWorkflow.contains("gradle :app:assembleDebug"))
+        assertTrue(androidWorkflow.contains("gh release"))
 
-        assertTrue(pagesWorkflow.contains("actions/upload-pages-artifact"))
-        assertTrue(pagesWorkflow.contains("actions/deploy-pages"))
+        assertTrue(pagesWorkflow.contains("actions/upload-pages-artifact@v4"))
+        assertTrue(pagesWorkflow.contains("actions/deploy-pages@v4"))
         assertTrue(pagesWorkflow.contains("path: 'website'"))
     }
 }

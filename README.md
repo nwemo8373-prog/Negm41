@@ -96,7 +96,7 @@
 ## 7. GitHub Actions Instructions
 
 1. ادفع المشروع إلى مستودع GitHub على فرع `main`.
-2. سيقوم مسار `.github/workflows/android-build.yml` تلقائياً بتشغيل الاختبارات والـ Lint وبناء `negm-isolated-env-debug-apk`.
+2. سيقوم مسار `.github/workflows/build-apk.yml` تلقائياً بتشغيل الاختبارات والـ Lint وبناء `negm-isolated-env-debug-apk`.
 3. لبناء `Release APK` موقع، أضف الأسرار التالية في `Settings -> Secrets and variables -> Actions`:
    - `KEYSTORE_BASE64`: محتوى ملف `.jks` مشفراً بصيغة Base64.
    - `STORE_PASSWORD`: كلمة مرور Keystore.
@@ -121,7 +121,7 @@ git tag v1.1.0
 git push origin v1.1.0
 ```
 
-سيقوم `android-build.yml` بإنشاء GitHub Release تلقائياً وإرفاق ملف الـ APK به.
+سيقوم `build-apk.yml` بإنشاء GitHub Release تلقائياً وإرفاق ملف الـ APK به.
 
 ---
 

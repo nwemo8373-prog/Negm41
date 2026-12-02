@@ -1,6 +1,7 @@
 package com.example
 
 import android.app.Application
+import androidx.work.Configuration
 import com.example.core.security.KeystoreCryptoManager
 import com.example.core.util.HostInfoProvider
 import com.example.core.util.NetworkMonitor
@@ -48,9 +49,12 @@ class NegmContainer(app: Application) {
     val releaseService = GitHubReleaseService()
 }
 
-class NegmApplication : Application() {
+class NegmApplication : Application(), Configuration.Provider {
     lateinit var container: NegmContainer
         private set
+
+    override val workManagerConfiguration: Configuration
+        get() = Configuration.Builder().build()
 
     override fun onCreate() {
         super.onCreate()

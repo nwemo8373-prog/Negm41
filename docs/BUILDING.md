@@ -29,4 +29,4 @@
 git tag v1.0.0
 git push origin v1.0.0
 ```
-يقوم `.github/workflows/android-build.yml` ببناء ونشر ملف APK تلقائياً داخل GitHub Releases.
+يقوم `.github/workflows/build-apk.yml` ببناء ونشر ملف APK تلقائياً داخل GitHub Releases.
